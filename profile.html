@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Past Question System</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <div class="profile-container">
+        <h1>Student Profile</h1>
+        <form id="profileForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="department">Department</label>
+            <select  id="department" required>
+                <option value="CSC">Computer Science</option>
+                <option value="MTH">Mathematics</option>
+                <option value="PHY">Physics</option>
+            </select>
+
+            <label for="matric">Matric No</label>
+            <input type="text" id="matric" placeholder="e.g U2020/5570***"  required>
+
+            <button  type="submit">Update Profile</button>
+        </form>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>

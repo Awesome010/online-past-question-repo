@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>Past Question System</h2>
+            <nav>
+                <a href="" class="active">Home</a>
+                <a href="browse.html">Browse Questions</a>
+                <a href="">Downloads</a>
+                <a href="profile.html">Profile</a>
+                <a href="">Logout</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Welcome, Student</h1>
+                <p>Access past questions by department, course or session.</p>
+            </header>
+
+            <section class="search-area">
+                <input type="text" placeholder="Search by course code or title..." id="searchInput">
+                <button onclick="search()">Search</button>
+            </section>
+            <section class="cards-container" id="questionCards">
+
+            </section>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

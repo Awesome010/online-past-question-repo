@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background: #f4f6fa;
+}
+
+.sidebar {
+    width: 220px;
+    background: #1a237e;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: white;
+    margin: 10px 0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 7px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: navy;
+    border-radius: 6px;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    margin-left: 12rem;
+}
+
+header h1 {
+    font-size: 24px;
+    color: #1a237e;
+}
+
+.search-area {
+    margin: 20px 0;
+}
+
+.search-area input {
+    padding: 10px;
+    width: 60%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.search-area button {
+    padding: 10px 20px;
+    background: #1a237e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}

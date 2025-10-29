@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Questions</title>
+    <link rel="stylesheet" href="browse.css">
+</head>
+<body>
+    <div class="browse-page">
+        <header>
+            <h1>Browse Past Questions</h1>
+            <div class="filters">
+                <input type="text" placeholder="Search by course or title" id="searchQuery">
+                <select name="" id="departmentFilter">
+                    <option value="">All Departments</option>
+                    <option value="CSC">Computer Science</option>
+                    <option value="MTH">Mathematics & Statistics</option>
+                    <option value="PHY">Physics</option>
+                </select>
+                <select name="" id="sessionFilter">
+                    <option value="">All Sessions</option>
+                    <option value="2023/2024">2023/2024</option>
+                    <option value="2022/2023">2022/2023</option>
+                    <option value="2021/2022">2021/2022</option>
+                    <option value="2020/2021">2020/2021</option>
+                </select>
+                <button href="pdfviewer.html" onclick="filterQuestions()">Search</button>
+            </div>
+        </header>
+
+        <main id="questionsList" class="questionGrid"></main>
+    </div>
+
+    <script src="browse.js"></script>
+</body>
+</html>
